@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="新余食单标志">
+  <rect width="64" height="64" rx="16" fill="#b4362c"/>
+  <path d="M12 31h40c0 12.5-8.5 21-20 21S12 43.5 12 31Z" fill="#fdf6e8"/>
+  <rect x="10" y="29" width="44" height="4" rx="2" fill="#fdf6e8"/>
+  <path d="M24 24c0-4 4-5 4-9M32 24c0-4 4-5 4-9M40 24c0-4 4-5 4-9" fill="none" stroke="#d79a45" stroke-width="3" stroke-linecap="round"/>
+  <path d="M27 41h10" stroke="#b4362c" stroke-width="3" stroke-linecap="round"/>
+</svg>
